@@ -9,6 +9,20 @@ Joomla's Smart Search indexes archived articles (state = 2) as if they were publ
 
 Articles themselves are never modified: their state, dates and public page stay as they are. Only the Smart Search index is affected.
 
+## Do you need this plugin?
+
+Since **Joomla 5.0**, the core **Smart Search - Content** plugin has a **Search Archived Content** option (enabled by default). Setting it to *No* and running the indexer excludes archived articles from the whole website.
+
+| Your website | Solution |
+|---|---|
+| Joomla 4.4 | This plugin: the core option doesn't exist. |
+| Joomla 5 or 6, exclude all archived articles | The core option is enough, you don't need this plugin. |
+| Joomla 5 or 6, exclude archived articles from some categories only | This plugin, with the *Categories* option. The core option applies to the whole website. |
+
+To find the core option: **System → Plugins**, filter the type on *finder*, open **Smart Search - Content** (in French: *Indexation - Articles*). Don't confuse it with **Content - Smart Search**, which has no options.
+
+If you use this plugin, leave the core option on *Yes*: the plugin then decides which archived articles are excluded.
+
 ## Requirements
 
 - Joomla 4.4, 5.x or 6.x
